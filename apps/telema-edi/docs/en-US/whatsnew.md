@@ -1,6 +1,10 @@
 ---
 ---
 
+##### Version 25.0.26320.0 | 2026-12-04
+- PDF attachments are now identified more reliably in incoming e-documents. If the file name is missing, attachment.pdf is used.
+- Several minor improvements.
+
 ##### Version 25.0.26320.0 | 2026-11-17
 - E-Document tables were not visible in the Retention Policy feature. This issue has been fixed.
 

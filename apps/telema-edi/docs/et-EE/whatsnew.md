@@ -1,6 +1,10 @@
 ---
 ---
 
+##### Versioon 25.0.26320.0 | 2026-12-04
+- PDF-manus leitakse sissetulevast e-dokumendist nüüd kindlamalt. Kui failinimi puudub, kasutatakse nime attachment.pdf.
+- Mitmed väiksemad parendused.
+
 ##### Versioon 25.0.26320.0 | 2026-11-17
 - E-dokumendi tabelid ei olnud nähtavad "Säilitamise poliitika" funktsionaalsuses. See probleem on parandatud.
 
